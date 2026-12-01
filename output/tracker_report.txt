@@ -1,5 +1,5 @@
 【美股信号验证器】
-历史正式推送总数：82
+历史正式推送总数：83
 已成熟10日信号数：72
 强势板块内信号数：1
 非强势板块信号数：77
@@ -8,6 +8,7 @@
 有效性：10 个交易日内，先触及 +5% 为有效；先触及 -5% 为无效；同日双触及为无法判定。
 
 最近具体推送：
+PFG｜日/4H｜信号K 2026-11-27｜推送 2026-11-28｜价 110.87000274658203｜其他（Life & Health Insurance）｜排名 -｜强势 未知｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 MOS｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 21.040000915527344｜其他（Fertilizers & Agricultural Chemicals）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 MAA｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 117.48999786376953｜其他（Multi-Family Residential REITs）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 FICO｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 708.5700073242188｜应用软件｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
@@ -19,8 +20,7 @@ ARE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 43.369998931884766�
 WAB｜日/4H｜信号K 2026-11-25｜推送 2026-11-26｜价 287.5899963378906｜其他（Construction Machinery & Heavy Transportation Equipment）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 TDY｜日/4H｜信号K 2026-11-23｜推送 2026-11-24｜价 630.6300048828125｜其他（Electronic Equipment & Instruments）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 TRGP｜日/4H｜信号K 2026-11-11｜推送 2026-11-12｜价 291.7799987792969｜其他（Oil & Gas Storage & Transportation）｜排名 -｜强势 否｜T+5 -2.18｜T+10 -3.849｜T+20 pending｜MFE10 2.951｜MAE10 -6.443｜无效
-UBER｜周线｜信号K 2026-11-06｜推送 2026-11-06｜价 68.58999633789062｜其他（Passenger Ground Transportation）｜排名 -｜强势 否｜T+5 1.604｜T+10 -7.465｜T+20 pending｜MFE10 3.893｜MAE10 -7.727｜无效
 
 全部历史策略统计（包括邮件隐藏及4小时记录）：
-{"total": 82, "priced": 81, "fresh": 81, "profit": 49, "loss": 24, "flat": 8, "win_rate": 60.49382716049383, "average_return": 3.9727875255859733}
+{"total": 83, "priced": 82, "fresh": 82, "profit": 48, "loss": 33, "flat": 1, "win_rate": 58.536585365853654, "average_return": 3.0924422816534034}
 最新收益采用拆股、分红复权后的可比价 / 原始推送价；缺失数据不按0计，统计保留最后有效收益。
