@@ -1,13 +1,14 @@
 【美股信号验证器】
-历史正式推送总数：83
+历史正式推送总数：84
 已成熟10日信号数：72
 强势板块内信号数：1
-非强势板块信号数：77
+非强势板块信号数：78
 
 基准：实际推送时冻结的 push_price；T+N 为 push_date 后第 N 个实际交易日收盘价。
 有效性：10 个交易日内，先触及 +5% 为有效；先触及 -5% 为无效；同日双触及为无法判定。
 
 最近具体推送：
+URI｜日/4H｜信号K 2026-11-30｜推送 2026-12-02｜价 1079.760009765625｜其他（Trading Companies & Distributors）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 PFG｜日/4H｜信号K 2026-11-27｜推送 2026-11-28｜价 110.87000274658203｜其他（Life & Health Insurance）｜排名 -｜强势 未知｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 MOS｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 21.040000915527344｜其他（Fertilizers & Agricultural Chemicals）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 MAA｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 117.48999786376953｜其他（Multi-Family Residential REITs）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
@@ -19,8 +20,7 @@ AXON｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 363.4800109863281�
 ARE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 43.369998931884766｜其他（Office REITs）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 WAB｜日/4H｜信号K 2026-11-25｜推送 2026-11-26｜价 287.5899963378906｜其他（Construction Machinery & Heavy Transportation Equipment）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 TDY｜日/4H｜信号K 2026-11-23｜推送 2026-11-24｜价 630.6300048828125｜其他（Electronic Equipment & Instruments）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-TRGP｜日/4H｜信号K 2026-11-11｜推送 2026-11-12｜价 291.7799987792969｜其他（Oil & Gas Storage & Transportation）｜排名 -｜强势 否｜T+5 -2.18｜T+10 -3.849｜T+20 pending｜MFE10 2.951｜MAE10 -6.443｜无效
 
 全部历史策略统计（包括邮件隐藏及4小时记录）：
-{"total": 83, "priced": 82, "fresh": 82, "profit": 48, "loss": 33, "flat": 1, "win_rate": 58.536585365853654, "average_return": 3.0924422816534034}
+{"total": 84, "priced": 82, "fresh": 82, "profit": 51, "loss": 31, "flat": 0, "win_rate": 62.19512195121951, "average_return": 3.311172742009718}
 最新收益采用拆股、分红复权后的可比价 / 原始推送价；缺失数据不按0计，统计保留最后有效收益。
