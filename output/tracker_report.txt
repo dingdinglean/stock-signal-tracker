@@ -22,5 +22,5 @@ ARE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 43.369998931884766�
 WAB｜日/4H｜信号K 2026-11-25｜推送 2026-11-26｜价 287.5899963378906｜其他（Construction Machinery & Heavy Transportation Equipment）｜排名 -｜强势 否｜T+5 4.997｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 
 全部历史策略统计（包括邮件隐藏及4小时记录）：
-{"total": 85, "priced": 84, "fresh": 84, "profit": 47, "loss": 37, "flat": 0, "win_rate": 55.952380952380956, "average_return": 3.292881543190851}
+{"total": 85, "priced": 84, "fresh": 84, "profit": 47, "loss": 37, "flat": 0, "win_rate": 55.952380952380956, "average_return": 3.3018717554848784}
 最新收益采用拆股、分红复权后的可比价 / 原始推送价；缺失数据不按0计，统计保留最后有效收益。
