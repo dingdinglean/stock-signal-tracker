@@ -1,26 +1,26 @@
 【美股信号验证器】
-历史正式推送总数：85
+历史正式推送总数：87
 已成熟10日信号数：72
 强势板块内信号数：1
-非强势板块信号数：79
+非强势板块信号数：81
 
 基准：实际推送时冻结的 push_price；T+N 为 push_date 后第 N 个实际交易日收盘价。
 有效性：10 个交易日内，先触及 +5% 为有效；先触及 -5% 为无效；同日双触及为无法判定。
 
 最近具体推送：
+XYL｜周线｜信号K 2026-12-04｜推送 2026-12-04｜价 100.37000274658203｜其他（Industrial Machinery & Supplies & Components）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+SRE｜周线｜信号K 2026-12-04｜推送 2026-12-04｜价 81.83000183105469｜其他（Multi-Utilities）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 URI｜日/4H｜信号K 2026-11-30｜推送 2026-12-02｜价 1079.760009765625｜其他（Trading Companies & Distributors）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 CMCSA｜月线｜信号K 2026-11-30｜推送 2026-12-02｜价 25.459999084472656｜其他（Cable & Satellite）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-PFG｜日/4H｜信号K 2026-11-27｜推送 2026-11-28｜价 110.87000274658203｜其他（Life & Health Insurance）｜排名 -｜强势 未知｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-MOS｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 21.040000915527344｜其他（Fertilizers & Agricultural Chemicals）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-MAA｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 117.48999786376953｜其他（Multi-Family Residential REITs）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-FICO｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 708.5700073242188｜应用软件｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-EXE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 87.44999694824219｜其他（Oil & Gas Exploration & Production）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-CBRE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 139.8000030517578｜其他（Real Estate Services）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-CARR｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 54.54999923706055｜其他（Building Products）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-AXON｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 363.4800109863281｜航空航天｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-ARE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 43.369998931884766｜其他（Office REITs）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-WAB｜日/4H｜信号K 2026-11-25｜推送 2026-11-26｜价 287.5899963378906｜其他（Construction Machinery & Heavy Transportation Equipment）｜排名 -｜强势 否｜T+5 4.997｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+PFG｜日/4H｜信号K 2026-11-27｜推送 2026-11-28｜价 110.87000274658203｜其他（Life & Health Insurance）｜排名 -｜强势 未知｜T+5 -1.028｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+MOS｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 21.040000915527344｜其他（Fertilizers & Agricultural Chemicals）｜排名 -｜强势 否｜T+5 1.759｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+MAA｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 117.48999786376953｜其他（Multi-Family Residential REITs）｜排名 -｜强势 否｜T+5 0.758｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+FICO｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 708.5700073242188｜应用软件｜排名 -｜强势 否｜T+5 -7.778｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+EXE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 87.44999694824219｜其他（Oil & Gas Exploration & Production）｜排名 -｜强势 否｜T+5 -3.145｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+CBRE｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 139.8000030517578｜其他（Real Estate Services）｜排名 -｜强势 否｜T+5 -2.661｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+CARR｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 54.54999923706055｜其他（Building Products）｜排名 -｜强势 否｜T+5 2.731｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+AXON｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 363.4800109863281｜航空航天｜排名 -｜强势 否｜T+5 1.007｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 
 全部历史策略统计（包括邮件隐藏及4小时记录）：
-{"total": 85, "priced": 84, "fresh": 84, "profit": 47, "loss": 37, "flat": 0, "win_rate": 55.952380952380956, "average_return": 3.3018717554848784}
+{"total": 87, "priced": 86, "fresh": 86, "profit": 50, "loss": 34, "flat": 2, "win_rate": 58.139534883720934, "average_return": 3.3449216199617195}
 最新收益采用拆股、分红复权后的可比价 / 原始推送价；缺失数据不按0计，统计保留最后有效收益。
