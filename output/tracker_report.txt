@@ -1,6 +1,6 @@
 【美股信号验证器】
 历史正式推送总数：87
-已成熟10日信号数：72
+已成熟10日信号数：73
 强势板块内信号数：1
 非强势板块信号数：81
 
@@ -10,8 +10,8 @@
 最近具体推送：
 XYL｜周线｜信号K 2026-12-04｜推送 2026-12-04｜价 100.37000274658203｜其他（Industrial Machinery & Supplies & Components）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 SRE｜周线｜信号K 2026-12-04｜推送 2026-12-04｜价 81.83000183105469｜其他（Multi-Utilities）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-URI｜日/4H｜信号K 2026-11-30｜推送 2026-12-02｜价 1079.760009765625｜其他（Trading Companies & Distributors）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
-CMCSA｜月线｜信号K 2026-11-30｜推送 2026-12-02｜价 25.459999084472656｜其他（Cable & Satellite）｜排名 -｜强势 否｜T+5 pending｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+URI｜日/4H｜信号K 2026-11-30｜推送 2026-12-02｜价 1079.760009765625｜其他（Trading Companies & Distributors）｜排名 -｜强势 否｜T+5 8.216｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
+CMCSA｜月线｜信号K 2026-11-30｜推送 2026-12-02｜价 25.459999084472656｜其他（Cable & Satellite）｜排名 -｜强势 否｜T+5 6.716｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 PFG｜日/4H｜信号K 2026-11-27｜推送 2026-11-28｜价 110.87000274658203｜其他（Life & Health Insurance）｜排名 -｜强势 未知｜T+5 -1.028｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 MOS｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 21.040000915527344｜其他（Fertilizers & Agricultural Chemicals）｜排名 -｜强势 否｜T+5 1.759｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 MAA｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 117.48999786376953｜其他（Multi-Family Residential REITs）｜排名 -｜强势 否｜T+5 0.758｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
@@ -22,5 +22,5 @@ CARR｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 54.54999923706055�
 AXON｜周线｜信号K 2026-11-27｜推送 2026-11-27｜价 363.4800109863281｜航空航天｜排名 -｜强势 否｜T+5 1.007｜T+10 pending｜T+20 pending｜MFE10 pending｜MAE10 pending｜pending
 
 全部历史策略统计（包括邮件隐藏及4小时记录）：
-{"total": 87, "priced": 86, "fresh": 86, "profit": 47, "loss": 39, "flat": 0, "win_rate": 54.65116279069767, "average_return": 2.8792845054626426}
+{"total": 87, "priced": 86, "fresh": 86, "profit": 54, "loss": 32, "flat": 0, "win_rate": 62.7906976744186, "average_return": 3.712990253692755}
 最新收益采用拆股、分红复权后的可比价 / 原始推送价；缺失数据不按0计，统计保留最后有效收益。
