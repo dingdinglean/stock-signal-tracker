@@ -118,7 +118,6 @@
       "ADSK",
       "AEE",
       "AEP",
-      "AES",
       "AFL",
       "AIG",
       "AIZ",
@@ -494,6 +493,7 @@
       "REGN",
       "RF",
       "RJF",
+      "RKT",
       "RL",
       "RMD",
       "ROK",
@@ -511,6 +511,7 @@
       "SKYD",
       "SLB",
       "SMCI",
+      "SN",
       "SNA",
       "SNDK",
       "SNPS",
@@ -533,7 +534,6 @@
       "T",
       "TDG",
       "TDY",
-      "TECH",
       "TEL",
       "TER",
       "TFC",
@@ -2635,6 +2635,11 @@
       "sector": "Industrials",
       "sector_theme": "其他（Aerospace）"
     },
+    "RKT": {
+      "industry": "Commercial & Residential Mortgage Finance",
+      "sector": "Financials",
+      "sector_theme": "其他（Commercial & Residential Mortgage Finance）"
+    },
     "RL": {
       "industry": "Apparel, Accessories & Luxury Goods",
       "sector": "Consumer Discretionary",
@@ -2724,6 +2729,11 @@
       "industry": "Technology Hardware, Storage & Peripherals",
       "sector": "Information Technology",
       "sector_theme": "AI基础设施"
+    },
+    "SN": {
+      "industry": "Household Appliances",
+      "sector": "Consumer Discretionary",
+      "sector_theme": "其他（Household Appliances）"
     },
     "SNA": {
       "industry": "Industrial Machinery & Supplies & Components",
@@ -3221,5 +3231,5 @@
       "sector_theme": "其他（Pharmaceuticals）"
     }
   },
-  "updated_at": "2026-12-06T23:41:36.901261+00:00"
+  "updated_at": "2026-12-14T07:15:14.719067+00:00"
 }
