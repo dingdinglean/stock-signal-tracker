@@ -9,11 +9,11 @@
       "ADSK",
       "AEP",
       "ALAB",
-      "ALNY",
       "AMAT",
       "AMD",
       "AMGN",
       "AMZN",
+      "ANT",
       "APP",
       "ARM",
       "ASML",
@@ -28,13 +28,11 @@
       "COST",
       "CPRT",
       "CRWD",
-      "CRWV",
       "CSCO",
       "CSX",
       "CTAS",
       "DASH",
       "DDOG",
-      "DXCM",
       "EXC",
       "FANG",
       "FAST",
@@ -42,8 +40,10 @@
       "FTNT",
       "GEHC",
       "GILD",
+      "GM",
       "GOOG",
       "GOOGL",
+      "HLT",
       "HON",
       "HONA",
       "IDXX",
@@ -52,11 +52,12 @@
       "ISRG",
       "KDP",
       "KLAC",
+      "KMB",
       "LIN",
       "LITE",
       "LRCX",
       "MAR",
-      "MCHP",
+      "MDLN",
       "MDLZ",
       "MELI",
       "META",
@@ -71,7 +72,6 @@
       "NFLX",
       "NVDA",
       "NXPI",
-      "ODFL",
       "ORLY",
       "PANW",
       "PAYX",
@@ -144,7 +144,6 @@
       "APO",
       "APP",
       "APTV",
-      "ARE",
       "ARES",
       "ATO",
       "AVGO",
@@ -386,6 +385,7 @@
       "LITE",
       "LLY",
       "LMT",
+      "LNG",
       "LNT",
       "LOW",
       "LRCX",
@@ -412,7 +412,6 @@
       "MMM",
       "MNST",
       "MO",
-      "MOS",
       "MPC",
       "MPWR",
       "MRK",
@@ -496,6 +495,7 @@
       "RKT",
       "RL",
       "RMD",
+      "ROIV",
       "ROK",
       "ROL",
       "ROP",
@@ -784,6 +784,11 @@
       "industry": "Communications Equipment",
       "sector": "Information Technology",
       "sector_theme": "其他（Communications Equipment）"
+    },
+    "ANT": {
+      "industry": "Software",
+      "sector": "Technology",
+      "sector_theme": "其他（Software）"
     },
     "AON": {
       "industry": "Insurance Brokers",
@@ -2070,6 +2075,11 @@
       "sector": "Industrials",
       "sector_theme": "航空航天"
     },
+    "LNG": {
+      "industry": "Oil & Gas Storage & Transportation",
+      "sector": "Energy",
+      "sector_theme": "能源"
+    },
     "LNT": {
       "industry": "Electric Utilities",
       "sector": "Utilities",
@@ -2149,6 +2159,11 @@
       "industry": "Financial Exchanges & Data",
       "sector": "Financials",
       "sector_theme": "其他（Financial Exchanges & Data）"
+    },
+    "MDLN": {
+      "industry": "Medical Equipment",
+      "sector": "Health Care",
+      "sector_theme": "其他（Medical Equipment）"
     },
     "MDLZ": {
       "industry": "Packaged Foods & Meats",
@@ -2649,6 +2664,11 @@
       "industry": "Health Care Equipment",
       "sector": "Health Care",
       "sector_theme": "医疗设备"
+    },
+    "ROIV": {
+      "industry": "Biotechnology",
+      "sector": "Health Care",
+      "sector_theme": "生物科技"
     },
     "ROK": {
       "industry": "Electrical Components & Equipment",
@@ -3231,5 +3251,5 @@
       "sector_theme": "其他（Pharmaceuticals）"
     }
   },
-  "updated_at": "2026-12-20T20:50:49.138432+00:00"
+  "updated_at": "2026-12-27T21:38:37.542035+00:00"
 }
